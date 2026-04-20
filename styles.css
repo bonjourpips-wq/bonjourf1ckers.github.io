@@ -1,0 +1,316 @@
+:root{
+  --bg: #FFEFF6;
+  --main: #AAA9C1;
+  --accent: #D4C0CE;
+
+  --wrap: 1440px; /* можно подвинуть под твой макет */
+}
+
+.wrap{
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*{ box-sizing: border-box; }
+
+html, body { height: 100%; }
+html, body{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  margin: 0;
+  background: var(--bg);
+  color: var(--main);
+  font-family: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; /* сюда позже подставим твой основной шрифт */
+  cursor: none; /* прячем системный курсор */
+}
+
+a{ color: inherit; }
+img{ max-width: 100%; display: block; }
+
+.wrap{
+  width: min(var(--wrap), calc(120% - 140px));
+  margin: 0 auto;
+}
+
+/* TOP NAV */
+.top{
+  padding-top: 25px;
+}
+
+.nav{
+  display: flex;
+  justify-content: center;
+  gap: 120px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.nav__link{
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav__link img{
+  display: block;
+  height: 40px;   /* подгони под макет */
+  width: auto;
+}
+
+.nav__n{
+  font-size: 18px;
+  vertical-align: top;
+  margin-right: 8px;
+}
+
+/* HERO */
+.hero{
+  padding: 40px 0 70px;
+}
+
+.hero__title{
+  width: min(1200px, 100%);
+  margin: 24px auto 0;
+}
+
+
+.hero__badge img{
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero__badge{
+  margin: 120px auto; /* сверху/снизу 120px */
+}
+
+.hero__text{
+  max-width: 620px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: color-mix(in srgb, var(--main) 70%, transparent);
+  margin: 26px 0 0 0;
+}
+
+/* EXPERIENCE */
+.exp{
+  padding: 40px 20px 15px;
+}
+
+p{
+  margin: 0 0 30px; /* было больше — сделай меньше */
+  line-height: 0,95; /* если нужно чуть компактнее */
+}
+
+.exp__grid{
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.exp__item{
+  margin: 0 0 0px;
+  color: color-mix(in srgb, var(--main) 80%, transparent);
+  font-size: 12px;
+}
+
+.exp__item{
+  margin-top: 120px;   /* опустить ниже — подбери */
+  margin-bottom: 0px; /* у тебя уже есть */
+}
+
+.exp__name{ color: var(--main); }
+.exp__date{ color: color-mix(in srgb, var(--main) 60%, transparent); }
+
+.exp__doodle{
+  width: 140px;
+  height: 80px;
+  margin-top: 40px;
+  border: 2px solid color-mix(in srgb, var(--main) 60%, transparent);
+  border-radius: 16px;
+  opacity: 0.35;
+}
+
+.exp__title{
+  width: min(760px, 100%);
+  margin: 0 0 35px;
+}
+
+.exp__right .exp__title{
+  display: block;
+  transform: translateX(-27px);
+}
+
+.exp__text{
+  display: grid;
+  gap: 10px;
+  max-width: 760px;
+  color: color-mix(in srgb, var(--main) 55%, transparent);
+  font-size: 35px; /* большие абзацы как в макете */
+  font-weight: 600;
+  line-height: 1;
+}
+
+.exp__right{
+  padding-left: 175px; /* ЭТО ОТСТУП ЗАГОЛОВКА */
+  box-sizing: border-box;
+}
+
+/* CASES */
+.cases{
+  padding: 40px 0 80px;
+}
+
+.cases__grid{
+  display: grid;
+  grid-template-columns: 1.55fr 1fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.case{
+  display: grid;
+  gap: 10px;
+}
+
+.case__img{
+  display: block;
+  text-decoration: none;
+}
+
+.case__img img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.case--big .case__img{
+  aspect-ratio: 1 / 1; /* большая квадратная */
+}
+
+.cases__grid .case:not(.case--big) .case__img{
+  aspect-ratio: 1 / 1.1; /* две правые чуть выше */
+}
+
+.case__cap{
+  margin: 0;
+  font-size: 11px;
+  color: color-mix(in srgb, var(--main) 65%, transparent);
+}
+
+/* CONTACT */
+.contact{
+  padding: 0px 0 60px;
+}
+
+
+.contact__title{
+  width: min(760px, 100%);
+  margin: 15px 475px 15px;
+}
+
+.contact__right .contact__title{
+  display: block;
+  transform: translateX(165px);
+}
+
+.contact__grid{
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 0px;
+  align-items: start;
+}
+
+.contact__label{
+  margin: 0;
+  font-size: 12px;
+  color: color-mix(in srgb, var(--main) 70%, transparent);
+}
+
+.contact__text{
+  margin: 0;
+  margin-left: 195px;
+  color: color-mix(in srgb, var(--main) 60%, transparent);
+  font-size: 35px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+
+
+
+.contact__right .contact__text{
+  display: block;
+  transform: translateX(100px);
+}
+
+
+/* FOOTER IMAGE */
+.footer-img{
+  position: relative;
+}
+
+.footer-img__bg{
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.footer-img__video{
+  position: absolute;
+  left: 50%;
+  top: 75%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+
+  width: 15%;
+  height: auto;
+}
+
+/* CUSTOM CURSOR */
+.cursor{
+  width: 100px;
+  height: 100px;
+  filter: blur(3px);
+  pointer-events: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 9999;
+
+  /* пульсация */
+  animation: cursorPulse 1.2s ease-in-out infinite;
+  transform: translate(-50%, -50%);
+  transform-origin: center;
+}
+
+.cursor img{
+  width: 200%;
+  height: 200%;
+  display: block;
+}
+
+@keyframes cursorPulse{
+  0%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50%      { transform: translate(-50%, -50%) scale(1.15); }
+}
+
+
+
+@keyframes trailFade{
+  to{
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8); /* ещё чуть сжимается */
+  }
+}
+
+body{ cursor: none; }
+/* hover-эффект курсора на ссылках */
+a:hover ~ .cursor { /* запасной вариант, не всегда сработает */
+}
